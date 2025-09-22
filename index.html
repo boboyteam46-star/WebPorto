@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Muhammad Azfa Haidar</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <!-- <nav class="navbar"> -->
+        <div class="logo animate-fade-in">Muhammad Azfa Haidar</div>
+
+        <ul class="nav-links">
+          <li><a href="#about" class="animate-fade-in delay-1">Tentang Saya</a></li>
+          <li><a href="#projects" class="animate-fade-in delay-2">Proyek</a></li>
+          <li><a href="#skills" class="animate-fade-in delay-3">Keahlian</a></li>
+          <!-- <li><a href="#experience" class="animate-fade-in delay-4">Pengalaman</a></li> -->
+          <li><a href="#contact" class="animate-fade-in delay-5">Kontak</a></li>
+        </ul>
+        <div class="burger" onclick="toggleMenu()">
+          <div class="line1"></div>
+          <div class="line2"></div>
+          <div class="line3"></div>
+        </div>
+        <!-- </nav> -->
+      </div>
+    </header>
+
+    <main>
+      <!-- About Section -->
+      <section id="about" class="hero section-spacing">
+        <div class="container hero-layout">
+          <div class="hero-content animate-slide-in-left">
+            <h1 id="heroTitle">Halo, saya <span class="highlight-text">Muhammad Azfa Haidar</span></h1>
+            <p class="status-text">Siswa SMKN 6 Jakarta - Jurusan Rekayasa Perangkat Lunak</p>
+            <p>Saya adalah seorang pengembang muda yang antusias dengan passion dalam menciptakan solusi teknologi inovatif. Saya bersemangat untuk terus belajar dan berkontribusi dalam dunia pengembangan perangkat lunak.</p>
+            <div class="hero-buttons">
+              <a href="#contact" class="btn primary-btn animate-bounce-in">Hubungi Saya</a>
+              <a href="#projects" class="btn secondary-btn animate-bounce-in delay-1">Lihat Proyek</a>
+            </div>
+          </div>
+          <div class="hero-image animate-slide-in-right">
+            <img src="slamet.jpeg" alt="" id="profilePhoto" />
+            <div class="image-placeholder" id="imagePlaceholder" style="display: none">
+              <i class="fas fa-user"></i>
+              <span>Foto Profil</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section section-spacing">
+        <div class="container">
+          <h2 class="animate-fade-in">Karya & Proyek Terbaik</h2>
+          <div class="project-grid">
+            <div class="project-card animate-scale-in">
+              <div class="project-icon">
+                <i class="fas fa-cash-register"></i>
+              </div>
+              <h3>Aplikasi POS Kantin</h3>
+              <p>Aplikasi Point of Sale sederhana untuk manajemen transaksi kantin sekolah, dilengkapi fitur inventaris dan laporan penjualan.</p>
+              <div class="tech-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+              </div>
+              <div class="project-links">
+                <a href="" target="_blank" class="btn secondary-btn"><i class="fas fa-play-circle"></i> Demo</a>
+                <a href="https://github.com/boboyteam46-star/WebKantin" target="_blank" class="btn secondary-btn"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+            <div class="project-card animate-scale-in delay-1">
+              <div class="project-icon">
+                <i class="fas fa-book"></i>
+              </div>
+              <h3>Website Warung</h3>
+              <p> Website sederhana untuk menampilkan daftar menu Warung Soto, lengkap dengan nama makanan, harga, dan deskripsi singkat, sehingga memudahkan pelanggan melihat pilihan menu secara online.</p>
+              <div class="tech-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+               
+              </div>
+              <div class="project-links">
+                <a href="" target="_blank" class="btn secondary-btn"><i class="fas fa-play-circle"></i> Demo</a>
+                <a href="https://github.com/boboyteam46-star/WebSoto" target="_blank" class="btn secondary-btn"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+            <div class="project-card animate-scale-in delay-2">
+              <div class="project-icon">
+                <i class="fas fa-sticky-note"></i>
+              </div>
+              <h3>Aplikasi Laundry</h3>
+              <p>Aplikasi web sederhana untuk mengelola layanan laundry, mulai dari pencatatan order, status cucian, hingga penyimpanan data pelanggan dan transaksi.</p>
+              <div class="tech-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>MySQL</span>
+              </div>
+              <div class="project-links">
+                <a href="" target="_blank" class="btn secondary-btn"><i class="fas fa-play-circle"></i> Demo</a>
+                <a href="https://github.com/boboyteam46-star/WebLaundry" target="_blank" class="btn secondary-btn"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section bg-light section-spacing">
+        <div class="container">
+          <h2 class="animate-fade-in">Keterampilan & Alat</h2>
+          <div class="skills-grid">
+            <div class="skill-item animate-skill-bounce">
+              <i class="fab fa-html5 skill-icon"></i>
+              <p>HTML</p>
+              <div class="skill-progress">
+                <div class="progress-bar" data-level="90"></div>
+              </div>
+            </div>
+            <div class="skill-item animate-skill-bounce delay-1">
+              <i class="fab fa-css3-alt skill-icon"></i>
+              <p>CSS</p>
+              <div class="skill-progress">
+                <div class="progress-bar" data-level="85"></div>
+              </div>
+            </div>
+            <div class="skill-item animate-skill-bounce delay-2">
+              <i class="fab fa-js-square skill-icon"></i>
+              <p>JavaScript</p>
+              <div class="skill-progress">
+                <div class="progress-bar" data-level="80"></div>
+              </div>
+            </div>
+            <div class="skill-item animate-skill-bounce delay-3">
+              <i class="fab fa-php skill-icon"></i>
+              <p>PHP</p>
+              <div class="skill-progress">
+                <div class="progress-bar" data-level="75"></div>
+              </div>
+            </div>
+            <div class="skill-item animate-skill-bounce delay-4">
+              <i class="fas fa-database skill-icon"></i>
+              <p>MySQL</p>
+              <div class="skill-progress">
+                <div class="progress-bar" data-level="70"></div>
+              </div>
+            </div>
+            <div class="skill-item animate-skill-bounce delay-5">
+              <i class="fab fa-git-alt skill-icon"></i>
+              <p>Git</p>
+              <div class="skill-progress">
+                <div class="progress-bar" data-level="80"></div>
+              </div>
+            </div>
+            <div class="skill-item animate-skill-bounce delay-6">
+              <i class="fab fa-github skill-icon"></i>
+              <p>GitHub</p>
+              <div class="skill-progress">
+                <div class="progress-bar" data-level="85"></div>
+              </div>
+            </div>
+            <div class="skill-item animate-skill-bounce delay-7">
+              <i class="fab fa-figma skill-icon"></i>
+              <p>Figma</p>
+              <div class="skill-progress">
+                <div class="progress-bar" data-level="65"></div>
+              </div>
+            </div>
+            <div class="skill-item animate-skill-bounce delay-8">
+              <i class="fas fa-code skill-icon"></i>
+              <p>VS Code</p>
+              <div class="skill-progress">
+                <div class="progress-bar" data-level="90"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <!-- <section id="experience" class="section section-spacing">
+            <div class="container">
+                <h2 class="animate-fade-in">Pengalaman</h2>
+                <div class="experience-item animate-slide-in-up">
+                    <div class="experience-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="experience-content">
+                        <h3>Magang Industri</h3>
+                        <h4>PT. [Nama Perusahaan Magang]</h4>
+                        <p class="experience-date">Januari 2023 - Juni 2023</p>
+                        <ul>
+                            <li>Mengembangkan fitur baru untuk sistem internal menggunakan PHP dan Laravel.</li>
+                            <li>Berkontribusi dalam tim pengembangan front-end untuk aplikasi manajemen inventaris.</li>
+                            <li>Melakukan debugging dan optimasi kode untuk meningkatkan performa aplikasi.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="experience-item animate-slide-in-up delay-1">
+                    <div class="experience-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="experience-content">
+                        <h3>Anggota Divisi IT</h3>
+                        <h4>Organisasi Siswa Intra Sekolah (OSIS) SMKN 6 Jakarta</h4>
+                        <p class="experience-date">Juli 2022 - Juni 2023</p>
+                        <ul>
+                            <li>Membantu pengelolaan dan pemeliharaan website sekolah.</li>
+                            <li>Memberikan dukungan teknis untuk acara-acara sekolah.</li>
+                            <li>Berpartisipasi dalam proyek pengembangan aplikasi internal OSIS.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+      <!-- Contact Section -->
+      <section id="contact" class="section bg-light section-spacing">
+        <div class="container">
+          <h2 class="animate-fade-in">Hubungi Saya</h2>
+          <p class="contact-description animate-fade-in delay-1">Tertarik untuk berkolaborasi atau ingin tahu lebih banyak? Jangan ragu untuk menghubungi saya!</p>
+          <div class="contact-container">
+            <div class="contact-info animate-fade-in delay-2">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-details">
+                  <h3>Email</h3>
+                  <a href="mailto:boboyteam46@gmail.com">boboyteam46@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fab fa-linkedin"></i>
+                </div>
+                <div class="contact-details">
+                  <h3>LinkedIn</h3>
+                  <a href="https://www.linkedin.com/in/muhammad-azfa-haidar-8094b2386" target="_blank">linkedin.com/in/Muhammad-azfa-haidar</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fab fa-github"></i>
+                </div>
+                <div class="contact-details">
+                  <h3>GitHub</h3>
+                  <a href="https://github.com/boboyteam46-star" target="_blank">github.com/Muhammad-Azfa-Haidar</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fab fa-instagram"></i>
+                </div>
+                <div class="contact-details">
+                  <h3>Instagram</h3>
+                  <a href="https://www.instagram.com/boboyteam?igsh=MWpsbTE0YzFmZnU3Zw==" target="_blank">@boboyteam</a>
+                </div>
+              </div>
+            </div>
+            <!-- <form class="contact-form animate-slide-in-up delay-3">
+                        <input type="text" placeholder="Nama Anda" required>
+                        <input type="email" placeholder="Email Anda" required>
+                        <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+                        <button type="submit" class="btn primary-btn glow-btn">Kirim Pesan</button>
+                    </form> -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2025</p>
+        <div class="social-links">
+          <a href="https://github.com/boboyteam46-star" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/muhammad-azfa-haidar-8094b2386/" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://www.instagram.com/boboyteam?igsh=MWpsbTE0YzFmZnU3Zw==" target="_blank"><i class="fab fa-instagram"></i></a>
+          <!-- <a href="https://twitter.com/namakamu" target="_blank"><i class="fab fa-twitter"></i></a> -->
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
